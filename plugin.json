@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "persona-builder",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "description": "Create Gabriel Personas with a source-to-outcome framework: ontology, Data Feeds, Signals, approved playbooks and evidence-backed ROI.",
   "author": {
     "name": "Gabriel Operator",
